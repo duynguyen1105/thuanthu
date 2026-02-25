@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0A1628"/>
+  <text x="32" y="26" text-anchor="middle" font-family="serif" font-weight="700" font-size="20" fill="#C8A45C">NH</text>
+  <text x="32" y="44" text-anchor="middle" font-family="sans-serif" font-weight="500" font-size="10" fill="#C8A45C" letter-spacing="2">TRAVEL</text>
+  <rect x="10" y="50" width="44" height="1.5" rx="0.75" fill="#C8A45C" opacity="0.4"/>
+</svg>

@@ -14,8 +14,8 @@ export default function Footer() {
               <p className="text-white/30 text-xs mt-1 tracking-wide">Dịch vụ xe du lịch</p>
             </div>
             <p className="text-sm text-white/40 leading-relaxed">
-              Dịch vụ cho thuê xe Ford Transit 16 chỗ cao cấp tại Ngọc Hồi, Kon Tum.
-              Phục vụ tận tâm, an toàn, đúng giờ.
+              Dịch vụ cho thuê xe du lịch Ford Transit 16 chỗ cao cấp tại Ngọc Hồi, Kon Tum.
+              Xe 16 chỗ Kontum phục vụ du lịch Ngọc Hồi, đám cưới, hội nghị — đi khắp cả nước.
             </p>
           </div>
 

@@ -1,3 +1,5 @@
+'use client'
+
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { Phone, MessageCircle } from 'lucide-react'
@@ -9,7 +11,7 @@ export default function CTA() {
   const inView = useInView(ref, { once: true, margin: '-100px' })
 
   return (
-    <section className="py-24 bg-cream-dark relative">
+    <section className="py-24 bg-cream-dark relative overflow-hidden">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8" ref={ref}>
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}

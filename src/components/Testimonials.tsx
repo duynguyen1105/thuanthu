@@ -1,3 +1,5 @@
+'use client'
+
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { Star, Quote } from 'lucide-react'
@@ -28,7 +30,7 @@ export default function Testimonials() {
   const inView = useInView(ref, { once: true, margin: '-100px' })
 
   return (
-    <section id="danh-gia" className="py-24 bg-cream relative">
+    <section id="danh-gia" className="py-24 bg-cream relative overflow-hidden">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-gold/3 rounded-full blur-[150px]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative" ref={ref}>
